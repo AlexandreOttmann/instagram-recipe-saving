@@ -1,0 +1,40 @@
+{
+  "expo": {
+    "name": "Recipe Inbox",
+    "slug": "recipe-inbox",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "scheme": "recipeinbox",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "bundleIdentifier": "com.alex.recipeinbox",
+      "supportsTablet": false
+    },
+    "android": {
+      "package": "com.alex.recipeinbox",
+      "adaptiveIcon": {
+        "backgroundColor": "#ffffff"
+      }
+    },
+    "extra": {
+      "apiBaseUrl": "http://192.168.1.11:8000"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-share-intent",
+        {
+          "iosActivationRules": {
+            "supportsWebURLWithMaxCount": 1,
+            "supportsText": true
+          },
+          "androidIntentFilters": [
+            "text/plain"
+          ]
+        }
+      ],
+      "expo-font"
+    ]
+  }
+}
