@@ -18,7 +18,7 @@ It's a personal-scale MVP: single user, no auth, optimised for "works for me" ov
 
 ### Mobile ([mobile/](mobile/))
 
-- **Expo SDK 54 / React Native 0.81 / React 19** — cross-platform mobile framework. Expo's managed workflow keeps the iteration loop fast (scan a QR with Expo Go, hot-reload on device) and only escalates to a native build when a feature actually needs one.
+- **Expo SDK 55 / React Native 0.81 / React 19** — cross-platform mobile framework. Expo's managed workflow keeps the iteration loop fast (scan a QR with Expo Go, hot-reload on device) and only escalates to a native build when a feature actually needs one.
 - **TypeScript** — typed end-to-end so the recipe JSON shape stays honest between the API and the UI.
 - **`expo-router`** — file-based routing for React Native (the screens in `app/` map directly to routes), similar in spirit to Next.js's app router.
 - **`expo-share-intent`** — registers the iOS Share Extension declaratively in `app.json` so an Instagram Reel can be shared straight into the app. Same library handles Android when the time comes, so the iOS work doesn't have to be redone.

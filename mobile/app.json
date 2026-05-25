@@ -6,7 +6,6 @@
     "orientation": "portrait",
     "scheme": "recipeinbox",
     "userInterfaceStyle": "automatic",
-    "newArchEnabled": true,
     "ios": {
       "bundleIdentifier": "com.alex.recipeinbox",
       "supportsTablet": false
@@ -18,23 +17,21 @@
       }
     },
     "extra": {
-      "apiBaseUrl": "http://192.168.1.11:8000"
+      "apiBaseUrl": "https://web-production-73112.up.railway.app",
+      "router": {},
+      "eas": {
+        "projectId": "7c572987-5259-4bb5-8a11-e05c265f6255"
+      }
     },
     "plugins": [
       "expo-router",
-      [
-        "expo-share-intent",
-        {
-          "iosActivationRules": {
-            "supportsWebURLWithMaxCount": 1,
-            "supportsText": true
-          },
-          "androidIntentFilters": [
-            "text/plain"
-          ]
-        }
-      ],
       "expo-font"
-    ]
+    ],
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/7c572987-5259-4bb5-8a11-e05c265f6255"
+    }
   }
 }
